@@ -1,5 +1,5 @@
 * [Home](https://github.com/fkvn/pos-system-service-restapi/wiki)
-* [Data Requirements](https://pos-system-service-restapi/blob/master/DataRequirements.md)
+* [Data Requirements](https://github.com/pos-system-service-restapi/blob/master/DataRequirements.md)
 * [Business Rules](https://github.com/fkvn/pos-system-service-restapi/wiki/Business-Rules)
 * [System Functions](https://github.com/fkvn/pos-system-service-restapi/wiki/System-Functions)
 * [System Features](https://github.com/fkvn/pos-system-service-restapi/wiki/System-Features)
