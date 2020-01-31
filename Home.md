@@ -10,6 +10,6 @@ It can handle various features (setting up menu, managing staff, inventory, orde
 
 * Click this [link](https://github.com/fkvn/pos-system-service-restapi/wiki/System-Features) for system features.
 
-* Click this [link](https://#) for system UI.
+* Click this [link](https://github.com/fkvn/pos-system-service-restapi//wiki) **(Updated soon)** for system UI.
 
-* Click this [link](https://#) for system API Documentations.
+* Click this [link](https://github.com/fkvn/pos-system-service-restapi//wiki) **(Updated soon)** for system API Documentations.
